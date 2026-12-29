@@ -1,5 +1,7 @@
 # Chat Anti-Spam
 
+English | [中文](README_zh.md)
+
 A client-side Fabric mod for Minecraft 1.21.11 that combines consecutive
 duplicate chat messages into one line and appends a count such as `[x5]`.
 While the chat screen is open, hover a chat line and click the `C` button at
