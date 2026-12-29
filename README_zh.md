@@ -1,6 +1,3 @@
-### README_zh.md
-
-```markdown
 # Chat Anti-Spam
 
 [English](README.md) | 中文
